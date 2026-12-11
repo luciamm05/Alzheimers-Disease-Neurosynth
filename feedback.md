@@ -1,0 +1,1 @@
+Hi Luciaa. I really liked how clear are your comments and they way of finding the files with loops is really useful, since it finds files automatically, even if the file names change. For improvement: in your first cell you import nilearn and matplotlib twice, since you only used plotting and plt, you could keep tose two lines to make the code cleaner. 
