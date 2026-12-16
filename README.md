@@ -1,14 +1,8 @@
 ## Brain Regions Associated with Alzheimer's Disease
 
-**Author:** Lucia Mosquera Macia 
-
-**Date:** 11/12/2026
-
-**Data source:** [Neurosynth - Alzheimer's disease] (# Brain Regions Associated with Alzheimer's Disease
-
 **Author:** Lucia Mosquera Macia
 
-**Date:** 12/12/2026
+**Date:** 11/12/2026
 
 **Data source:** [Neurosynth - Alzheimer's disease](https://neurosynth.org/analyses/terms/alzheimer%20disease/)
 
